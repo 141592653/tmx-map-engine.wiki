@@ -1,3 +1,3 @@
-=Display=
-==Basic display==
+#Display
+##Basic display
 You first have to declare a TmxME object. 
